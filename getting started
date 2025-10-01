@@ -1,0 +1,3 @@
+# getting started 
+n= input("veuillez entrez votre nom")
+print("hello", n)
